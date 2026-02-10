@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>今まで何日生きてきた？</title>
+    <link rel="stylesheet" href="my-web.css">
+</head>
+<body>
+   <div class="section">
+        <h3>STEP 1: 誕生日をセット</h3>
+        <input type="date" id="birthday">
+        <button onclick="setCorrectAnswer()">正解をセットする</button>
+        <p id="setupMessage"></p>
+    </div>
+
+    <div class="section" id="quizSection" style="display:none;">
+        <h3>STEP 2: 何日生きてるか当ててみて！</h3>
+        <input type="number" id="guessInput" placeholder="例: 10000">
+        <button onclick="checkGuess()">回答する</button>
+        <p id="quizResult"></p>
+    </div>
+
+    <script src="my-web.js"></script>
+</body>
+</html>

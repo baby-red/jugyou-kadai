@@ -1,0 +1,98 @@
+/* 全体の背景と文字の基本設定 */
+body {
+    background-color: #f0f2f5;
+    color: #333;
+    font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+    margin: 0;
+}
+
+h1 {
+    color: #2c3e50;
+    margin-bottom: 30px;
+}
+
+/* 入力エリアをカード状にする */
+.section {
+    background: #ffffff;
+    width: 100%;
+    max-width: 400px;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease;
+}
+
+.section h3 {
+    margin-top: 0;
+    font-size: 1.1rem;
+    color: #555;
+    border-left: 4px solid #007bff;
+    padding-left: 10px;
+}
+
+/* 入力フォームの見た目 */
+input[type="date"],
+input[type="number"] {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-sizing: border-box; /* 幅がはみ出さないように設定 */
+    font-size: 1rem;
+}
+
+/* ボタンの共通デザイン */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* メッセージのスタイル */
+#setupMessage, #quizResult {
+    margin-top: 15px;
+    min-height: 1.5em;
+    text-align: center;
+}
+
+.hint {
+    display: block;
+    padding: 10px;
+    background-color: #e7f3ff;
+    border-radius: 6px;
+    color: #007bff;
+}
+
+.correct {
+    display: block;
+    padding: 15px;
+    background-color: #d4edda;
+    border: 2px solid #28a745;
+    border-radius: 6px;
+    color: #155724;
+    animation: pop 0.3s ease-out;
+}
+
+/* 正解した時のアニメーション */
+@keyframes pop {
+    0% { transform: scale(0.9); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
